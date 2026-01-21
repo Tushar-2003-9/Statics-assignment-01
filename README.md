@@ -1,0 +1,1 @@
+# Statics-assignment-01
